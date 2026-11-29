@@ -1,0 +1,6 @@
+{
+  "name": "FIT X Unisex Fitness Studio – A/C Gym Cuddalore",
+  "description": "Air-conditioned unisex fitness studio at Bharathi Road, Pudupalayam, Cuddalore. Discover strength training, cardio fitness, and a modern space designed for everyday movement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

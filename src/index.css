@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-onyx: #090807;
+    --bg-basalt: #110F0D;
+    --bg-stone: #171411;
+    --text-alabaster: #FAF8F5;
+    --text-muted: #9E9589;
+    --accent-gold: #D4A853;
+    --accent-gold-light: #E6C378;
+    --accent-bronze: #C59341;
+    --accent-sand: #D6CFC2;
+    --border-hairline: rgba(250, 248, 245, 0.1);
+  }
+
+  body {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-onyx);
+    color: var(--text-alabaster);
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: 'Sora', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-editorial {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-sans-body {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-num {
+  font-family: 'Space Grotesk', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* @react-bits/ShinyText-JS-CSS Keyframes & Warm Luxury Variants (Zero Blue) */
+@keyframes rb-shine {
+  0% {
+    background-position: 100%;
+  }
+  100% {
+    background-position: -100%;
+  }
+}
+
+.rb-shiny-text-silver {
+  color: rgba(230, 224, 214, 0.76);
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 38%,
+    rgba(255, 252, 245, 0.98) 50%,
+    rgba(255, 255, 255, 0) 62%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.rb-shiny-text-gold {
+  color: rgba(230, 195, 120, 0.84);
+  background: linear-gradient(
+    120deg,
+    rgba(212, 168, 83, 0.25) 35%,
+    rgba(255, 248, 225, 1) 50%,
+    rgba(212, 168, 83, 0.25) 65%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.rb-shiny-text-champagne {
+  color: rgba(214, 207, 194, 0.8);
+  background: linear-gradient(
+    120deg,
+    rgba(214, 207, 194, 0.2) 35%,
+    rgba(255, 250, 235, 1) 50%,
+    rgba(214, 207, 194, 0.2) 65%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.rb-shiny-animate {
+  animation: rb-shine 4s linear infinite;
+}
+
+/* Hero Highlight Word Shimmer — Brushed Champagne Gold */
+.shiny-gold-word {
+  background: linear-gradient(
+    110deg,
+    #D4A853 22%,
+    #FFF7E0 50%,
+    #C59341 78%
+  );
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: rb-shine 4.5s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Infinite Kinetic Marquee */
+@keyframes rb-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-33.333%);
+  }
+}
+
+.rb-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: rb-marquee 32s linear infinite;
+}
+
+.rb-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-slow-spin {
+  animation: slow-spin 36s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rb-shiny-animate,
+  .shiny-gold-word,
+  .rb-marquee-track,
+  .animate-slow-spin {
+    animation: none !important;
+  }
+}
